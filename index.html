@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    <header>
+
+    </header>
+    <main>
+        <!--form: é o container principal do formulario. Ele guarda todos os campos do formulario-->
+        <!-- action: esse atributo define o destino dos dados do formulario-->
+         <form action="">
+            <fieldset>
+                <legend>Dados Pessoais</legend>
+
+                <!--label-->
+                <label for="nome"> Nome:</label>
+                <!--input-->
+                <input type="text" name="nome" id="nome"/>
+
+               <div>
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email" placeholder="exemplo@email.com">
+               </div>
+
+               <div>
+                <label for="senha">Senha:</label>
+                <input type="password" name="senha" id="senha">
+               </div>
+
+               <div>
+                <label for="datadenascimento">Data de Nascimento:</label>
+                <input type="date" name="datadenascimento" id="datadenascimento">
+               </div>
+               <div>
+                <label for="nomedamae">Nome da Mãe:</label>
+                <input type="text" name="nomedamae" id="nomedamae">
+               </div>
+
+               <div>
+                <label for="estado">Estado:</label>
+
+                <select name="estado" id="estado">
+                    <option value="ES">ES</option>
+                    <option value="RJ">RJ</option>
+                    <option value="SP">SP</option>
+                    <option value="MG">MG</option>
+                    <option value="PR">PR</option>
+                </select>
+                </div>
+
+                 <!-- label (etiqueta,rótulo,selo) define um rótulo/etiqueta para vários elementos: -->
+                    <label for="nome">Nome:</label>
+                    <!-- INPUT (entrada) é a tag mais importante do formulário. Ela especifica um campo de entrada onde o usuário pode inserir dados. -->
+                    <!--name: o nome dado ao input.  -->
+                    <!--id: a identificação do input.  -->
+                    <!--placeholder: o texto exibido dentro do input para o usuário  -->
+                    
+            </fieldset>
+            <fieldset>
+                <legend>Lista para Casa Nova</legend>
+                <div>
+                <input type="checkbox" name="Geladeira" id="Geladeira">
+                <label for="Geladeira">Geladeira</label>
+                </div>
+
+                <div>
+                <input type="checkbox" name="Fogão" id="Fogão">
+                <label for="Fogão">Fogão</label>
+                </div>
+
+                <div>
+                <input type="checkbox" name="Máquina lavar roupa" id="Máquina lava roupa">
+                <label for="Maquina lavar roupa">Máquina de Lavar Roupas</label>
+                </div>
+
+                <div>
+                <input type="checkbox" name="Cama" id="Cama">
+                <label for="Cama">Cama</label>
+                </div>
+
+                <div>
+                <input type="checkbox" name="mesa" id="mesa">
+                <label for="mesa">Mesa</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Selecione o que você deseja:</legend>
+                <input type="checkbox" name="camera" id="camera">
+                <label for="camera">Ligar a Camera</label>
+
+                <input type="checkbox" name="microfone" id="microfone" checked>
+                <label for="microfone">Ligar o Microfone</label>
+
+            </fieldset>
+            <fieldset>
+                <legend>Selecione o seu gênero</legend>
+                <!--os names tem que ser iguais para ficarem no mesmo grupo, assim só seleciona um-->
+
+                <input type="radio" name="genero" id="masculino"/>
+                <label for="masculino">Masculino</label>
+
+                <input type="radio" name="genero" id="feminino"/>
+                <label for="feminino">Feminino</label>
+
+                <input type="radio" name="genero" id="outros"/>
+                <label for="outros">Prefiro Não Informar</label>
+            </fieldset>
+         </form>
+    </main>
+</body>
+</html>
